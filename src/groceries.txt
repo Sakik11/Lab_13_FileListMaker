@@ -1,0 +1,7 @@
+-milk
+-bread
+-eggs
+-rice
+-bannanas
+-chicken
+cereal
